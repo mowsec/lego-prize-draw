@@ -104,15 +104,6 @@ This tool was born from the realization that if you're giving away something as 
 3. **Practice your dramatic flair** - the tool provides the suspense, but you provide the showmanship!
 4. **Bring extra LEGO sets** - trust me on this one
 
-## 🤝 Contributing
-
-Found a bug? Want to add more dramatic flair? PRs welcome! Just remember:
-
-- Keep it silly
-- Add more monkey emojis if possible
-- Test with weird CSV files
-- Make sure the drama level is appropriately high
-
 ## 📜 License
 
 This project is licensed under the "Do Whatever You Want With It But Please Give Me Credit If You Use It At A Conference" license. 
